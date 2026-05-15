@@ -24,7 +24,7 @@ A simple embedded calculator built using **ESP32**, a **4×4 matrix keypad**, an
 | ESP32 Dev Module | 240 MHz, WiFi/BT | 1 |
 | 16×2 LCD with I2C module | Address 0x27, 5V | 1 |
 | 4×4 Matrix Keypad | 16 keys, row-column scan | 1 |
-| Breadboard | 830 tie-points | 1 |
+| USB ISP Programmer (MiniCore Programmer) | USB, in-system programming | 1 |
 | Jumper Wires | Male-to-male | Several |
 
 ---
